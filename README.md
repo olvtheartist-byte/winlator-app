@@ -6,7 +6,7 @@
 
 A device-focused development fork of Winlator, targeting Android devices with Qualcomm Snapdragon 845 / Adreno 630 (including Samsung Galaxy S9+) while retaining the upstream Winlator architecture and third-party notices.
 
-**Current status:** early development. The Android app is based on the upstream Winlator app source. Device-specific optimizations are being introduced incrementally and must pass Android build and runtime validation before being described as active.
+**Current status:** development build. JVM tests and the debug APK build have passed in CI for the current application revision. Android lint and APK-output verification are also included in the CI pipeline. Real-device behavior and game performance have not yet been validated; those checks are intentionally left for testing on the target phone.
 
 ## Target platform
 
@@ -26,11 +26,13 @@ A device-focused development fork of Winlator, targeting Android devices with Qu
 
 ## Build
 
-The project uses the Gradle wrapper. The fork uses the distinct Android application ID `com.winlator.edition845` so it can be installed alongside the original Winlator without replacing its data. A GitHub Actions workflow runs JVM tests, builds the debug APK, and uploads it as an artifact.
+The project uses the Gradle wrapper. The fork uses the distinct Android application ID `com.winlator.edition845` so it can be installed alongside the original Winlator without replacing its data. GitHub Actions runs JVM unit tests, Android lint, builds the debug APK, verifies that the APK exists, and uploads it as an artifact.
 
 ```sh
-./gradlew --no-daemon testDebugUnitTest assembleDebug
+./gradlew --no-daemon testDebugUnitTest lintDebug assembleDebug
 ```
+
+To obtain the latest APK, open the repository's **Actions** tab, select the successful **Android build** run for the `winlator-845-edition` branch, and download the `winlator-845-debug` artifact.
 
 ## Experimental risk settings
 
