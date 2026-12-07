@@ -13,9 +13,9 @@ import java.util.Locale;
 
 /**
  * Opt-in experimental controls and a read-only device capability report.
- *
- * Risk switches remain placeholders until a matching native/runtime change
- * exists. Android thermal management and platform safety limits are untouched.
+ * Box64 DynaCache is connected to the guest launcher; other experimental
+ * switches remain informational until their runtime integrations are tested.
+ * Android thermal management and platform safety limits are untouched.
  */
 public final class RiskSettingsFragment extends PreferenceFragmentCompat {
     @Override
