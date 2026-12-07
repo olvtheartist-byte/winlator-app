@@ -370,8 +370,8 @@
     <string name="risk_runtime_title">Runtime e memória</string>
     <string name="risk_memory">Política experimental de memória</string>
     <string name="risk_memory_desc">Sinalizador reservado para futuros ajustes de alocação. Não altera limites do sistema.</string>
-    <string name="risk_box64_dynacache">Limitar cache persistente do Box64 (512 MiB)</string>
-    <string name="risk_box64_dynacache_desc">Quando ativado, limita o cache de código recompilado do Box64 a 512 MiB por ambiente. Quando desativado, mantém o padrão do Box64 0.4.4: cache ativo com limite de 2 GiB.</string>
+    <string name="risk_box64_dynacache">Cache persistente do Box64 (DynaCache)</string>
+    <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; usa até 512 MiB por ambiente. Desative se notar incompatibilidade ou comportamento anormal.</string>
     <string name="risk_safety_title">Segurança térmica</string>
     <string name="risk_status_title">Estado da integração</string>
     <string name="risk_status_partial">O DynaCache do Box64 e o limite ampliado do cache de shaders Mesa já estão ligados ao launcher. Sincronização e política de memória continuam sem efeito no runtime até serem implementadas e testadas.</string>
