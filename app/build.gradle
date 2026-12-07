@@ -5,8 +5,10 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.winlator'
+        applicationId 'com.winlator.edition845'
         minSdkVersion 26
+        // Keep the inherited legacy-storage behavior required by Winlator's
+        // container filesystem; this fork is distributed as a sideloaded APK.
         targetSdkVersion 28
         versionCode 33
         versionName "11.2"
@@ -25,6 +27,9 @@ android {
 
     lintOptions {
         checkReleaseBuilds false
+        // Google Play's target-level policy does not apply to this sideloaded fork.
+        // Raising targetSdk would change the inherited storage access model.
+        disable 'ExpiredTargetSdkVersion'
     }
 
     ndkVersion '24.0.8215888'

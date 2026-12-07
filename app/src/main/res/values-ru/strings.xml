@@ -245,7 +245,7 @@
     <string name="system_font">Системный шрифт</string>
     <string name="vulkan_version">Версия Вулкана</string>
     <string name="exposed_extensions">Открытые расширения</string>
-    <string name="multiselection_combobox_display_text">%d из %d товаров</string>
+    <string name="multiselection_combobox_display_text">%1$d из %2$d элементов</string>
     <string name="voltage">Напряжение</string>
     <string name="current">ток</string>
     <string name="capacity">Емкость</string>
@@ -299,4 +299,18 @@
     <string name="enable_background_wakelock">Включить wakelock, когда устройство заблокировано</string>
     <string name="save_mem_on_run_from_steam">Экономия памяти при запуске из Steam</string>
     <string name="present_mode">Режим презентации</string>
+    <string name="hide_mouse_cursor">Скрыть курсор мыши</string>
+    <string name="risk_settings">Экспериментальные настройки</string>
+    <string name="risk_settings_warning">Экспериментальные параметры могут вызывать нестабильность, несовместимость или неожиданные завершения работы. Защита от перегрева и системные механизмы безопасности Android остаются включёнными.</string>
+    <string name="risk_graphics_title">Графика</string>
+    <string name="risk_shader_cache">Включить постоянный кэш шейдеров Mesa (до 1 ГиБ)</string>
+    <string name="risk_shader_cache_desc">Увеличивает стандартный лимит с 512 МиБ до 1 ГиБ и гарантирует включение дискового кэша Mesa. Может сократить повторную компиляцию при последующих запусках, но не устраняет первоначальную компиляцию и использует больше места в хранилище.</string>
+    <string name="risk_runtime_title">Среда выполнения и память</string>
+    <string name="risk_box64_dynacache">Постоянный кэш Box64 (DynaCache)</string>
+    <string name="risk_box64_dynacache_desc">Сохраняет скомпилированный Box64 код для повторного использования между запусками. Может сократить повторную компиляцию; размер папки кэша ограничен 512 МиБ. Отключите параметр, если заметите несовместимость или необычное поведение.</string>
+    <string name="risk_safety_title">Защита от перегрева</string>
+    <string name="risk_status_title">Состояние интеграции</string>
+    <string name="risk_status_partial">Обе настройки кэша подключены к загрузчику и по умолчанию выключены. Включайте их по отдельности и отключайте, если в игре возникают проблемы с совместимостью.</string>
+    <string name="native_resolution">Исходное разрешение</string>
+    <string name="ddraw_wrapper">Обёртка DDraw</string>
 </resources>

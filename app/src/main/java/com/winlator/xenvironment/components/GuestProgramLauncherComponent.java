@@ -11,6 +11,7 @@ import com.winlator.box64.Box64PresetManager;
 import com.winlator.core.Callback;
 import com.winlator.core.DefaultVersion;
 import com.winlator.core.EnvVars;
+import com.winlator.core.ExperimentalRuntimeConfig;
 import com.winlator.core.FileUtils;
 import com.winlator.core.GeneralComponents;
 import com.winlator.core.LocaleHelper;
@@ -101,6 +102,7 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
         envVars.put("ANDROID_SYSVSHM_SERVER", rootDir+UnixSocketConfig.SYSVSHM_SERVER_PATH);
 
         if (this.envVars != null) envVars.putAll(this.envVars);
+        applyExperimentalShaderCache(envVars);
 
         File shmDir = new File(rootDir, "/tmp/shm");
         if (!shmDir.isDirectory()) shmDir.mkdirs();
@@ -142,7 +144,10 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
 
         envVars.put("BOX64_NOBANNER", box64Logs >= 1 ? "0" : "1");
         envVars.put("BOX64_DYNAREC", "1");
-        envVars.put("BOX64_DYNACACHE", "0");
+
+        // Box64's persistent dynarec cache remains opt-in.
+        ExperimentalRuntimeConfig.applyBox64DynaCache(envVars,
+            preferences.getBoolean("risk_box64_dynacache", false));
 
         if (box64Logs >= 1) {
             envVars.put("BOX64_LOG", "1");
@@ -170,6 +175,14 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
 
         File box64RCFile = new File(rootFS.getRootDir(), "/etc/config.box64rc");
         envVars.put("BOX64_RCFILE", box64RCFile.getPath());
+    }
+
+    private void applyExperimentalShaderCache(EnvVars envVars) {
+        Context context = environment.getContext();
+        SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(context);
+
+        ExperimentalRuntimeConfig.applyMesaShaderCache(envVars,
+            preferences.getBoolean("risk_shader_cache_experimental", false));
     }
 
     @Override

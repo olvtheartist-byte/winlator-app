@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Winlator</string>
+    <string name="app_name">Winlator 845 Edition</string>
     <string name="run">Run</string>
     <string name="edit">Edit</string>
     <string name="remove">Remove</string>
@@ -303,7 +303,7 @@
     <string name="system_font">System Font</string>
     <string name="vulkan_version">Vulkan Version</string>
     <string name="exposed_extensions">Exposed Extensions</string>
-    <string name="multiselection_combobox_display_text">%d of %d items</string>
+    <string name="multiselection_combobox_display_text">%1$d of %2$d items</string>
     <string name="voltage">Voltage</string>
     <string name="current">Current</string>
     <string name="capacity">Capacity</string>
@@ -359,4 +359,16 @@
     <string name="fgs_notification_content_else">Winlator is running in the background</string>
     <string name="save_mem_on_run_from_steam">Save memory on run from Steam</string>
     <string name="present_mode">Present Mode</string>
+
+    <string name="risk_settings">Configurações de risco</string>
+    <string name="risk_settings_warning">Opções experimentais. Podem causar instabilidade, incompatibilidade ou encerramentos inesperados. As proteções térmicas e de segurança do Android permanecem ativas.</string>
+    <string name="risk_graphics_title">Gráficos</string>
+    <string name="risk_shader_cache">Ativar cache persistente de shaders Mesa (até 1 GiB)</string>
+    <string name="risk_shader_cache_desc">Aumenta o limite padrão de 512 MiB para 1 GiB e garante que o cache em disco do Mesa esteja ativo. Pode reduzir recompilações em execuções futuras; não elimina a compilação inicial e usa mais armazenamento.</string>
+    <string name="risk_runtime_title">Runtime e memória</string>
+    <string name="risk_box64_dynacache">Cache persistente do Box64 (DynaCache)</string>
+    <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; limita a pasta de cache a 512 MiB. Desative se notar incompatibilidade ou comportamento anormal.</string>
+    <string name="risk_safety_title">Segurança térmica</string>
+    <string name="risk_status_title">Estado da integração</string>
+    <string name="risk_status_partial">As duas opções de cache estão conectadas ao launcher e desligadas por padrão. Ative cada uma separadamente e desative-a se algum jogo apresentar incompatibilidade.</string>
 </resources>

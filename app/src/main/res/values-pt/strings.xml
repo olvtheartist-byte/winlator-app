@@ -245,7 +245,7 @@
     <string name="system_font">Fonte do Sistema</string>
     <string name="vulkan_version">Versão Vulkan</string>
     <string name="exposed_extensions">Extensões Expostas</string>
-    <string name="multiselection_combobox_display_text">%d de %d itens</string>
+    <string name="multiselection_combobox_display_text">%1$d de %2$d itens</string>
     <string name="voltage">Tensão</string>
     <string name="current">Corrente</string>
     <string name="capacity">Capacidade</string>
@@ -299,4 +299,18 @@
     <string name="enable_background_wakelock">Ativar wakelock quando o dispositivo está bloqueado</string>
     <string name="save_mem_on_run_from_steam">Economize memória ao executar a partir do Steam</string>
     <string name="present_mode">Modo de Apresentação</string>
+    <string name="hide_mouse_cursor">Ocultar cursor do mouse</string>
+    <string name="risk_settings">Configurações de risco</string>
+    <string name="risk_settings_warning">Opções experimentais. Podem causar instabilidade, incompatibilidade ou encerramentos inesperados. As proteções térmicas e de segurança do Android permanecem ativas.</string>
+    <string name="risk_graphics_title">Gráficos</string>
+    <string name="risk_shader_cache">Ativar cache persistente de shaders Mesa (até 1 GiB)</string>
+    <string name="risk_shader_cache_desc">Aumenta o limite padrão de 512 MiB para 1 GiB e garante que o cache em disco do Mesa esteja ativo. Pode reduzir recompilações em execuções futuras; não elimina a compilação inicial e usa mais armazenamento.</string>
+    <string name="risk_runtime_title">Runtime e memória</string>
+    <string name="risk_box64_dynacache">Cache persistente do Box64 (DynaCache)</string>
+    <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; limita a pasta de cache a 512 MiB. Desative se notar incompatibilidade ou comportamento anormal.</string>
+    <string name="risk_safety_title">Segurança térmica</string>
+    <string name="risk_status_title">Estado da integração</string>
+    <string name="risk_status_partial">As duas opções de cache estão conectadas ao launcher e desligadas por padrão. Ative cada uma separadamente e desative-a se algum jogo apresentar incompatibilidade.</string>
+    <string name="native_resolution">Nativa</string>
+    <string name="ddraw_wrapper">Wrapper DDraw</string>
 </resources>
