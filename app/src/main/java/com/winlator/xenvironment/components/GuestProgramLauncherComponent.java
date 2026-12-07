@@ -11,6 +11,7 @@ import com.winlator.box64.Box64PresetManager;
 import com.winlator.core.Callback;
 import com.winlator.core.DefaultVersion;
 import com.winlator.core.EnvVars;
+import com.winlator.core.ExperimentalRuntimeConfig;
 import com.winlator.core.FileUtils;
 import com.winlator.core.GeneralComponents;
 import com.winlator.core.LocaleHelper;
@@ -30,7 +31,6 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
     private String box64Preset = Box64Preset.CONSERVATIVE;
     private Callback<Integer> terminationCallback;
     private static final Object lock = new Object();
-    private static final int DYNACACHE_LIMIT_MIB = 512;
 
     @Override
     public void start() {
@@ -145,13 +145,9 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
         envVars.put("BOX64_NOBANNER", box64Logs >= 1 ? "0" : "1");
         envVars.put("BOX64_DYNAREC", "1");
 
-        // Box64's persistent dynarec cache is opt-in. Keep the existing default
-        // behavior unless the experimental setting is explicitly enabled.
-        boolean enableDynacache = preferences.getBoolean("risk_box64_dynacache", false);
-        envVars.put("BOX64_DYNACACHE", enableDynacache ? "1" : "0");
-        if (enableDynacache) {
-            envVars.put("BOX64_DYNACACHE_LIMIT", DYNACACHE_LIMIT_MIB);
-        }
+        // Box64's persistent dynarec cache remains opt-in.
+        ExperimentalRuntimeConfig.applyBox64DynaCache(envVars,
+            preferences.getBoolean("risk_box64_dynacache", false));
 
         if (box64Logs >= 1) {
             envVars.put("BOX64_LOG", "1");
@@ -185,12 +181,8 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
         Context context = environment.getContext();
         SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(context);
 
-        // Mesa's default container profile already uses a 512 MiB shader cache.
-        // This opt-in setting raises its persistent limit to 1 GiB.
-        if (preferences.getBoolean("risk_shader_cache_experimental", false)) {
-            envVars.put("MESA_SHADER_CACHE_DISABLE", "false");
-            envVars.put("MESA_SHADER_CACHE_MAX_SIZE", "1G");
-        }
+        ExperimentalRuntimeConfig.applyMesaShaderCache(envVars,
+            preferences.getBoolean("risk_shader_cache_experimental", false));
     }
 
     @Override
