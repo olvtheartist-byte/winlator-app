@@ -19,9 +19,9 @@
             app:summary="@string/risk_memory_desc"
             app:defaultValue="false" />
         <SwitchPreferenceCompat
-            app:key="risk_box64_experimental"
-            app:title="@string/risk_box64"
-            app:summary="@string/risk_box64_desc"
+            app:key="risk_box64_dynacache"
+            app:title="@string/risk_box64_dynacache"
+            app:summary="@string/risk_box64_dynacache_desc"
             app:defaultValue="false" />
     </PreferenceCategory>
     <PreferenceCategory app:title="Diagnóstico do aparelho">
@@ -36,6 +36,6 @@
         app:selectable="false" />
     <Preference
         app:title="@string/risk_status_title"
-        app:summary="@string/risk_not_yet_applied"
+        app:summary="@string/risk_status_partial"
         app:selectable="false" />
 </PreferenceScreen>
