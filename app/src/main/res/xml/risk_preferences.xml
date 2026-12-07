@@ -6,16 +6,8 @@
             app:title="@string/risk_shader_cache"
             app:summary="@string/risk_shader_cache_desc"
             app:defaultValue="false" />
-        <Preference
-            app:title="@string/risk_sync"
-            app:summary="@string/risk_sync_desc"
-            app:selectable="false" />
     </PreferenceCategory>
     <PreferenceCategory app:title="@string/risk_runtime_title">
-        <Preference
-            app:title="@string/risk_memory"
-            app:summary="@string/risk_memory_desc"
-            app:selectable="false" />
         <SwitchPreferenceCompat
             app:key="risk_box64_dynacache"
             app:title="@string/risk_box64_dynacache"
