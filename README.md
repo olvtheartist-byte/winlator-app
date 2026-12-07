@@ -28,7 +28,7 @@ A device-focused development fork of Winlator, targeting Android devices with Qu
 The project uses the Gradle wrapper. A GitHub Actions workflow builds the debug APK on pushes to the development branch and uploads it as an artifact.
 
 ```sh
-./gradlew --no-daemon assembleDebug
+./gradlew --no-daemon testDebugUnitTest assembleDebug
 ```
 
 ## Experimental risk settings
