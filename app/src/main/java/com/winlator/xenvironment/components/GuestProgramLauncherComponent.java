@@ -30,6 +30,7 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
     private String box64Preset = Box64Preset.CONSERVATIVE;
     private Callback<Integer> terminationCallback;
     private static final Object lock = new Object();
+    private static final int DYNACACHE_LIMIT_MIB = 512;
 
     @Override
     public void start() {
@@ -142,7 +143,14 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
 
         envVars.put("BOX64_NOBANNER", box64Logs >= 1 ? "0" : "1");
         envVars.put("BOX64_DYNAREC", "1");
-        envVars.put("BOX64_DYNACACHE", "0");
+
+        // Box64's persistent dynarec cache is opt-in. Keep the existing default
+        // behavior unless the experimental setting is explicitly enabled.
+        boolean enableDynacache = preferences.getBoolean("risk_box64_dynacache", false);
+        envVars.put("BOX64_DYNACACHE", enableDynacache ? "1" : "0");
+        if (enableDynacache) {
+            envVars.put("BOX64_DYNACACHE_LIMIT", DYNACACHE_LIMIT_MIB);
+        }
 
         if (box64Logs >= 1) {
             envVars.put("BOX64_LOG", "1");
