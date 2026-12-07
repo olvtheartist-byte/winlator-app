@@ -311,4 +311,6 @@
     <string name="risk_safety_title">Защита от перегрева</string>
     <string name="risk_status_title">Состояние интеграции</string>
     <string name="risk_status_partial">Обе настройки кэша подключены к загрузчику и по умолчанию выключены. Включайте их по отдельности и отключайте, если в игре возникают проблемы с совместимостью.</string>
+    <string name="native_resolution">Исходное разрешение</string>
+    <string name="ddraw_wrapper">Обёртка DDraw</string>
 </resources>
