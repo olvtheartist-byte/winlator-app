@@ -311,4 +311,6 @@
     <string name="risk_safety_title">Segurança térmica</string>
     <string name="risk_status_title">Estado da integração</string>
     <string name="risk_status_partial">As duas opções de cache estão conectadas ao launcher e desligadas por padrão. Ative cada uma separadamente e desative-a se algum jogo apresentar incompatibilidade.</string>
+    <string name="native_resolution">Nativa</string>
+    <string name="ddraw_wrapper">Wrapper DDraw</string>
 </resources>
