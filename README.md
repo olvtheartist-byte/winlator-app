@@ -33,7 +33,7 @@ The project uses the Gradle wrapper. A GitHub Actions workflow builds the debug 
 
 ## Experimental risk settings
 
-The separate **Configurações de risco** page includes one runtime-connected option: **Box64 DynaCache**. When enabled, the launcher sets `BOX64_DYNACACHE=1` and caps the persistent code cache at 512 MiB per container environment. It is disabled by default, preserving the inherited behavior, and can be turned off if a title behaves incorrectly. The Box64 0.4.4 usage documentation confirms these variables and the cache-size limit. The shader-cache, synchronization, and memory-policy switches remain informational placeholders and do not yet change runtime behavior.
+The separate **Configurações de risco** page includes two runtime-connected options. **Box64 DynaCache** enables Box64's persistent dynamic-recompiler cache with a 512 MiB cap per container environment; it is off by default. **Mesa shader cache** raises the existing 512 MiB shader-cache limit to 1 GiB and ensures the cache is enabled; it is also off by default. The Mesa option can reduce repeated shader recompilation in later runs, but cannot remove first-run shader compilation stutter. Both options are opt-in and can be disabled if a game behaves incorrectly. The synchronization and memory-policy switches remain informational placeholders.
 
 ## Upstream and credits
 
