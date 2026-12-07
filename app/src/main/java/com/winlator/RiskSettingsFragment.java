@@ -13,8 +13,7 @@ import java.util.Locale;
 
 /**
  * Opt-in experimental controls and a read-only device capability report.
- * Box64 DynaCache is connected to the guest launcher; other experimental
- * switches remain informational until their runtime integrations are tested.
+ * Both cache controls are connected to the guest launcher and opt-in.
  * Android thermal management and platform safety limits are untouched.
  */
 public final class RiskSettingsFragment extends PreferenceFragmentCompat {
