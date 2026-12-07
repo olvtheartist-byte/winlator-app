@@ -6,11 +6,11 @@ import static org.junit.Assert.assertEquals;
 
 public class ExperimentalRuntimeConfigTest {
     @Test
-    public void box64DynacacheIsDisabledByDefault() {
-        EnvVars envVars = new EnvVars();
+    public void box64DynacacheKeepsUpstreamDefaultWhenLimitIsDisabled() {
+        EnvVars envVars = new EnvVars("BOX64_DYNACACHE=0 BOX64_DYNACACHE_LIMIT=512");
         ExperimentalRuntimeConfig.applyBox64DynaCache(envVars, false);
 
-        assertEquals("0", envVars.get("BOX64_DYNACACHE"));
+        assertEquals("", envVars.get("BOX64_DYNACACHE"));
         assertEquals("", envVars.get("BOX64_DYNACACHE_LIMIT"));
     }
 
