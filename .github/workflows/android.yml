@@ -38,6 +38,9 @@ jobs:
           test -f gradle/wrapper/gradle-wrapper.jar
           bash ./gradlew --version
 
+      - name: Run JVM unit tests
+        run: bash ./gradlew --no-daemon --stacktrace testDebugUnitTest
+
       - name: Build debug APK
         run: bash ./gradlew --no-daemon --stacktrace assembleDebug
 
