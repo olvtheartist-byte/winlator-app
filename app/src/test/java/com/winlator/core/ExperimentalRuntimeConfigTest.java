@@ -3,8 +3,17 @@ package com.winlator.core;
 import org.junit.Test;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertFalse;
+import static org.junit.Assert.assertTrue;
 
 public class ExperimentalRuntimeConfigTest {
+    @Test
+    public void containerDefaultsKeepMesaCacheAndAvoidUnknownTurnipFlag() {
+        assertTrue(Container.DEFAULT_ENV_VARS.contains("MESA_SHADER_CACHE_DISABLE=false"));
+        assertTrue(Container.DEFAULT_ENV_VARS.contains("MESA_SHADER_CACHE_MAX_SIZE=512MB"));
+        assertFalse(Container.DEFAULT_ENV_VARS.contains("TU_DEBUG=noconform"));
+    }
+
     @Test
     public void box64DynacacheIsDisabledByDefault() {
         EnvVars envVars = new EnvVars();
