@@ -33,7 +33,7 @@ public class ExperimentalRuntimeConfigTest {
     }
 
     @Test
-    public void mesaShaderCacheCanBeExpanded() {
+    public void mesaShaderCacheCanBeEnabledWithOneGiBCap() {
         EnvVars envVars = new EnvVars("MESA_SHADER_CACHE_DISABLE=true MESA_SHADER_CACHE_MAX_SIZE=512MB");
         ExperimentalRuntimeConfig.applyMesaShaderCache(envVars, true);
 
