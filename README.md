@@ -33,7 +33,7 @@ The project uses the Gradle wrapper. A GitHub Actions workflow builds the debug 
 
 ## Experimental risk settings
 
-The first development stage adds a separate **Configurações de risco** page. Its initial switches are persisted preferences/placeholders only; they do not yet alter Box64, Wine, DXVK, Vulkan, shader compilation, memory allocation, or frame presentation. Runtime integration will be added only alongside a concrete implementation and validation.
+The separate **Configurações de risco** page includes one runtime-connected option: **Box64 DynaCache**. When enabled, the launcher sets `BOX64_DYNACACHE=1` and caps the persistent code cache at 512 MiB per container environment. It is disabled by default, preserving the inherited behavior, and can be turned off if a title behaves incorrectly. The Box64 0.4.4 usage documentation confirms these variables and the cache-size limit. The shader-cache, synchronization, and memory-policy switches remain informational placeholders and do not yet change runtime behavior.
 
 ## Upstream and credits
 
