@@ -15,6 +15,8 @@ A device-focused development fork of Winlator, targeting Android devices with Qu
 - Qualcomm Adreno 630
 - ARM64 userspace
 
+The app intentionally retains Android target SDK 28 because the inherited Winlator container filesystem depends on the legacy external-storage access model. This fork is distributed as a sideloaded APK, not through Google Play. Do not raise the target SDK without first migrating and validating the container storage implementation.
+
 ## Development principles
 
 - Preserve upstream license notices and third-party attributions.
