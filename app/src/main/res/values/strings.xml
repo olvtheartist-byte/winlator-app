@@ -359,4 +359,20 @@
     <string name="fgs_notification_content_else">Winlator is running in the background</string>
     <string name="save_mem_on_run_from_steam">Save memory on run from Steam</string>
     <string name="present_mode">Present Mode</string>
+
+    <string name="risk_settings">Configurações de risco</string>
+    <string name="risk_settings_warning">Opções experimentais. Podem causar instabilidade, incompatibilidade ou encerramentos inesperados. As proteções térmicas e de segurança do Android permanecem ativas.</string>
+    <string name="risk_graphics_title">Gráficos</string>
+    <string name="risk_shader_cache">Cache experimental de shaders</string>
+    <string name="risk_shader_cache_desc">Sinalizador reservado para uma futura política de cache. Ainda não altera a compilação de shaders.</string>
+    <string name="risk_sync">Sincronização experimental</string>
+    <string name="risk_sync_desc">Sinalizador reservado para testes de sincronização compatíveis. Ainda não altera VSync ou apresentação.</string>
+    <string name="risk_runtime_title">Runtime e memória</string>
+    <string name="risk_memory">Política experimental de memória</string>
+    <string name="risk_memory_desc">Sinalizador reservado para futuros ajustes de alocação. Não altera limites do sistema.</string>
+    <string name="risk_box64">Opções experimentais do Box64</string>
+    <string name="risk_box64_desc">Sinalizador reservado para futuros perfis de compatibilidade e desempenho.</string>
+    <string name="risk_safety_title">Segurança térmica</string>
+    <string name="risk_status_title">Estado da integração</string>
+    <string name="risk_not_yet_applied">Os controles são salvos no aparelho, mas ainda não alteram o comportamento dos jogos. Cada opção será ligada ao runtime somente após implementação e testes.</string>
 </resources>
