@@ -19,6 +19,7 @@ A device-focused development fork of Winlator, targeting Android devices with Qu
 
 - Preserve upstream license notices and third-party attributions.
 - Prefer measurable optimizations over cosmetic “performance” switches.
+- Avoid shipping Turnip debug flags that are not recognized by the Adreno 630 driver build.
 - Keep experimental settings opt-in and clearly disclose when a control is not yet connected to the runtime.
 - Never disable Android thermal management or platform safety protections.
 - Keep compatibility and stability as selectable priorities; experimental settings may cause crashes or rendering issues.
