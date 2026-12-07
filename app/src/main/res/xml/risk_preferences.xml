@@ -24,6 +24,12 @@
             app:summary="@string/risk_box64_desc"
             app:defaultValue="false" />
     </PreferenceCategory>
+    <PreferenceCategory app:title="Diagnóstico do aparelho">
+        <Preference
+            app:key="risk_device_profile"
+            app:title="Hardware detectado"
+            app:selectable="false" />
+    </PreferenceCategory>
     <Preference
         app:title="@string/risk_safety_title"
         app:summary="@string/risk_settings_warning"
