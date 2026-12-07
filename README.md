@@ -34,7 +34,7 @@ The project uses the Gradle wrapper. The fork uses the distinct Android applicat
 
 ## Experimental risk settings
 
-The separate **Configurações de risco** page includes two runtime-connected options. **Box64 DynaCache** enables Box64's persistent dynamic-recompiler cache with a 512 MiB cache-folder limit; it is off by default. **Mesa shader cache** raises the Winlator container default of 512 MiB to 1 GiB and explicitly enables the on-disk cache; it is also off by default. The Mesa option can reuse previously compiled shaders in later runs when a Mesa driver is active, but cannot remove first-run shader compilation stutter. Both options are opt-in and can be disabled if a game behaves incorrectly. The synchronization and memory-policy switches remain informational placeholders.
+The separate **Configurações de risco** page includes two runtime-connected options. **Box64 DynaCache** enables Box64's persistent dynamic-recompiler cache with a 512 MiB cache-folder limit; it is off by default. **Mesa shader cache** raises the Winlator container default of 512 MiB to 1 GiB and explicitly enables the on-disk cache; it is also off by default. The Mesa option can reuse previously compiled shaders in later runs when a Mesa driver is active, but cannot remove first-run shader compilation stutter. Both options are opt-in and can be disabled if a game behaves incorrectly. Only runtime-connected options are shown; unfinished synchronization and memory controls are intentionally omitted rather than presented as working settings.
 
 ## Upstream and credits
 
