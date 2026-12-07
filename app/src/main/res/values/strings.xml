@@ -364,7 +364,7 @@
     <string name="risk_settings_warning">Opções experimentais. Podem causar instabilidade, incompatibilidade ou encerramentos inesperados. As proteções térmicas e de segurança do Android permanecem ativas.</string>
     <string name="risk_graphics_title">Gráficos</string>
     <string name="risk_shader_cache">Cache experimental de shaders</string>
-    <string name="risk_shader_cache_desc">Sinalizador reservado para uma futura política de cache. Ainda não altera a compilação de shaders.</string>
+    <string name="risk_shader_cache_desc">Aumenta o limite do cache persistente de shaders Mesa de 512 MiB para 1 GiB e garante que esteja ativo. Pode reduzir recompilações em execuções futuras; não elimina a compilação inicial e usa mais armazenamento.</string>
     <string name="risk_sync">Sincronização experimental</string>
     <string name="risk_sync_desc">Sinalizador reservado para testes de sincronização compatíveis. Ainda não altera VSync ou apresentação.</string>
     <string name="risk_runtime_title">Runtime e memória</string>
@@ -374,5 +374,5 @@
     <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; usa até 512 MiB por ambiente. Desative se notar incompatibilidade ou comportamento anormal.</string>
     <string name="risk_safety_title">Segurança térmica</string>
     <string name="risk_status_title">Estado da integração</string>
-    <string name="risk_status_partial">O DynaCache do Box64 já está ligado ao launcher. Os demais controles gráficos e de memória continuam sem efeito no runtime até serem implementados e testados.</string>
+    <string name="risk_status_partial">O DynaCache do Box64 e o limite ampliado do cache de shaders Mesa já estão ligados ao launcher. Sincronização e política de memória continuam sem efeito no runtime até serem implementadas e testadas.</string>
 </resources>
