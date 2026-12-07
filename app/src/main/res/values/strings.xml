@@ -18,7 +18,6 @@
     <string name="updating_system_files">Updating System Files...</string>
     <string name="starting_up">Starting up...</string>
     <string name="unable_to_install_system_files">Unable to install system files</string>
-    <string name="keyboard">Keyboard</string>
     <string name="toggle_fullscreen">Toggle Fullscreen</string>
     <string name="exit">Exit</string>
     <string name="no_control_element_selected">No control element selected</string>
@@ -48,7 +47,7 @@
     <string name="do_you_want_to_duplicate_this_container">Do you want to duplicate this container?</string>
     <string name="do_you_want_to_remove_this_file">Do you want to remove this file?</string>
     <string name="do_you_want_to_remove_this_controller">Do you want to remove this controller?</string>
-    <string name="do_you_want_to_remove_this_wine_version">Do you want to remove this Wine version?</string>
+    <string name="do_you_want_to_remove_this_wine_version">Do you want to remove this wine version?</string>
     <string name="do_you_want_to_remove_this_preset">Do you want to remove this preset?</string>
     <string name="do_you_want_to_remove_this_component_version">Do you want to remove this component version?</string>
     <string name="do_you_want_to_end_this_process">Do you want to end this process?</string>
@@ -123,19 +122,19 @@
     <string name="install_wine">Install Wine</string>
     <string name="version">Version</string>
     <string name="unable_to_install_wine">Unable to install Wine</string>
-    <string name="unable_to_remove_this_wine_version">Unable to remove this Wine version</string>
+    <string name="unable_to_remove_this_wine_version">Unable to remove this wine version</string>
     <string name="wine_version">Wine Version</string>
     <string name="removing_wine">Removing Wine...</string>
     <string name="preparing_installation">Preparing installation...</string>
     <string name="finishing_installation">Finishing installation...</string>
     <string name="storage_info">Storage Info</string>
     <string name="drive_c">Drive C:</string>
-    <string name="cache" translatable="false">Cache</string>
+    <string name="cache">Cache</string>
     <string name="total">Total</string>
     <string name="clear_cache">Clear Cache</string>
     <string name="estimated_used_space">Estimated Used Space</string>
     <string name="advanced">Advanced</string>
-    <string name="box64" translatable="false">Box64</string>
+    <string name="box64">Box64</string>
     <string name="system">System</string>
     <string name="box64_preset">Box64 Preset</string>
     <string name="box64_version">Box64 Version</string>
@@ -147,7 +146,7 @@
     <string name="_new">new</string>
     <string name="task_manager">Task Manager</string>
     <string name="process_name">Process Name</string>
-    <string name="pid" translatable="false">PID</string>
+    <string name="pid">PID</string>
     <string name="memory">Memory</string>
     <string name="battery">Battery</string>
     <string name="end_process">End Process</string>
@@ -175,7 +174,7 @@
         <i><b>WineD3D</b></i> is a translation layer for DirectX 1-11 to OpenGL.<br /><br />
         <i><b>DXVK</b></i> is a translation layer for Direct3D 9-11 to Vulkan.<br /><br />
         <i><b>VKD3D</b></i> is a translation layer for Direct3D 12 API to Vulkan.<br /><br />
-        <i><b>CNC DDraw</b></i> is an implementation of DirectDraw for better compatibility with classic games.
+        <i><b>CNC DDraw</b></i> is an implementation of DirectDraw for classic games.
     ]]></string>
     <string name="box64_env_var_help__dynarec_safeflags" translatable="false"><![CDATA[
         Handling of flags on CALL/RET opcodes<br /><br />
@@ -238,7 +237,7 @@
     <string name="save_logs_to_file">Save logs to file</string>
     <string name="new_folder">New Folder</string>
     <string name="view_style">View Style</string>
-    <string name="there_already_file_with_that_name">There is already a file with that name</string>
+    <string name="there_already_file_with_that_name">There is already file with that name</string>
     <string name="cut">Cut</string>
     <string name="copying_files">Copying Files...</string>
     <string name="removing_files">Removing Files...</string>
@@ -370,8 +369,8 @@
     <string name="risk_runtime_title">Runtime e memória</string>
     <string name="risk_memory">Política experimental de memória</string>
     <string name="risk_memory_desc">Sinalizador reservado para futuros ajustes de alocação. Não altera limites do sistema.</string>
-    <string name="risk_box64_dynacache">Cache persistente do Box64 (DynaCache)</string>
-    <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; usa até 512 MiB por ambiente. Desative se notar incompatibilidade ou comportamento anormal.</string>
+    <string name="risk_box64_dynacache">Limitar cache persistente do Box64 (512 MiB)</string>
+    <string name="risk_box64_dynacache_desc">Quando ativado, limita o cache de código recompilado do Box64 a 512 MiB por ambiente. Quando desativado, mantém o padrão do Box64 0.4.4: cache ativo com limite de 2 GiB.</string>
     <string name="risk_safety_title">Segurança térmica</string>
     <string name="risk_status_title">Estado da integração</string>
     <string name="risk_status_partial">O DynaCache do Box64 e o limite ampliado do cache de shaders Mesa já estão ligados ao launcher. Sincronização e política de memória continuam sem efeito no runtime até serem implementadas e testadas.</string>
