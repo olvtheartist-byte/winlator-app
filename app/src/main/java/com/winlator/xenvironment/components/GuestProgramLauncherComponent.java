@@ -102,6 +102,7 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
         envVars.put("ANDROID_SYSVSHM_SERVER", rootDir+UnixSocketConfig.SYSVSHM_SERVER_PATH);
 
         if (this.envVars != null) envVars.putAll(this.envVars);
+        applyExperimentalShaderCache(envVars);
 
         File shmDir = new File(rootDir, "/tmp/shm");
         if (!shmDir.isDirectory()) shmDir.mkdirs();
@@ -178,6 +179,18 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
 
         File box64RCFile = new File(rootFS.getRootDir(), "/etc/config.box64rc");
         envVars.put("BOX64_RCFILE", box64RCFile.getPath());
+    }
+
+    private void applyExperimentalShaderCache(EnvVars envVars) {
+        Context context = environment.getContext();
+        SharedPreferences preferences = PreferenceManager.getDefaultSharedPreferences(context);
+
+        // Mesa's default container profile already uses a 512 MiB shader cache.
+        // This opt-in setting raises its persistent limit to 1 GiB.
+        if (preferences.getBoolean("risk_shader_cache_experimental", false)) {
+            envVars.put("MESA_SHADER_CACHE_DISABLE", "false");
+            envVars.put("MESA_SHADER_CACHE_MAX_SIZE", "1G");
+        }
     }
 
     @Override
