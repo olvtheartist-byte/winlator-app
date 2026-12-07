@@ -364,7 +364,7 @@
     <string name="risk_settings_warning">Opções experimentais. Podem causar instabilidade, incompatibilidade ou encerramentos inesperados. As proteções térmicas e de segurança do Android permanecem ativas.</string>
     <string name="risk_graphics_title">Gráficos</string>
     <string name="risk_shader_cache">Ativar cache persistente de shaders Mesa (até 1 GiB)</string>
-    <string name="risk_shader_cache_desc">Força o cache de shaders em disco do Mesa e define o limite em 1 GiB. Pode evitar recompilar shaders já armazenados em execuções futuras; não elimina a compilação inicial e pode usar mais armazenamento. O efeito depende de o jogo usar um driver Mesa.</string>
+    <string name="risk_shader_cache_desc">Aumenta o limite padrão de 512 MiB para 1 GiB e garante que o cache em disco do Mesa esteja ativo. Pode reduzir recompilações em execuções futuras; não elimina a compilação inicial e usa mais armazenamento.</string>
     <string name="risk_sync">Sincronização experimental</string>
     <string name="risk_sync_desc">Sinalizador reservado para testes de sincronização compatíveis. Ainda não altera VSync ou apresentação.</string>
     <string name="risk_runtime_title">Runtime e memória</string>
@@ -374,5 +374,5 @@
     <string name="risk_box64_dynacache_desc">Guarda código recompilado pelo Box64 para reutilização entre execuções. Pode reduzir recompilações repetidas; limita a pasta de cache a 512 MiB. Desative se notar incompatibilidade ou comportamento anormal.</string>
     <string name="risk_safety_title">Segurança térmica</string>
     <string name="risk_status_title">Estado da integração</string>
-    <string name="risk_status_partial">O DynaCache do Box64 e o cache de shaders Mesa já estão ligados ao launcher. Sincronização e política de memória continuam informativas e não alteram o runtime.</string>
+    <string name="risk_status_partial">O DynaCache do Box64 e o cache de shaders Mesa já estão ligados ao launcher. O cache Mesa passa do limite padrão de 512 MiB para 1 GiB quando ativado. Sincronização e política de memória continuam informativas.</string>
 </resources>
