@@ -25,6 +25,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+          cache: gradle
 
       - name: Set up Android SDK and required packages
         uses: android-actions/setup-android@v3
@@ -34,11 +35,11 @@ jobs:
       - name: Verify Android toolchain
         run: |
           java -version
-          sdkmanager --list_installed
-          test -x ./gradlew
+          test -f gradle/wrapper/gradle-wrapper.jar
+          bash ./gradlew --version
 
       - name: Build debug APK
-        run: ./gradlew --no-daemon --stacktrace assembleDebug
+        run: bash ./gradlew --no-daemon --stacktrace assembleDebug
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
