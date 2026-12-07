@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory app:title="@string/risk_graphics_title">
+        <SwitchPreferenceCompat
+            app:key="risk_shader_cache_experimental"
+            app:title="@string/risk_shader_cache"
+            app:summary="@string/risk_shader_cache_desc"
+            app:defaultValue="false" />
+        <SwitchPreferenceCompat
+            app:key="risk_sync_experimental"
+            app:title="@string/risk_sync"
+            app:summary="@string/risk_sync_desc"
+            app:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory app:title="@string/risk_runtime_title">
+        <SwitchPreferenceCompat
+            app:key="risk_memory_policy_experimental"
+            app:title="@string/risk_memory"
+            app:summary="@string/risk_memory_desc"
+            app:defaultValue="false" />
+        <SwitchPreferenceCompat
+            app:key="risk_box64_experimental"
+            app:title="@string/risk_box64"
+            app:summary="@string/risk_box64_desc"
+            app:defaultValue="false" />
+    </PreferenceCategory>
+    <Preference
+        app:title="@string/risk_safety_title"
+        app:summary="@string/risk_settings_warning"
+        app:selectable="false" />
+    <Preference
+        app:title="@string/risk_status_title"
+        app:summary="@string/risk_not_yet_applied"
+        app:selectable="false" />
+</PreferenceScreen>
