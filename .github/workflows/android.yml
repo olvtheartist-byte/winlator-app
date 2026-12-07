@@ -4,9 +4,7 @@ on:
   push:
     branches:
       - main
-  pull_request:
-    branches:
-      - main
+      - winlator-845-edition
   workflow_dispatch:
 
 permissions:
